@@ -1,0 +1,29 @@
+{
+  "name": "@tt-tmc/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "gen:openapi": "pnpm run build && node ./dist/cli/gen-openapi.js",
+    "lint": "eslint src --max-warnings 0",
+    "test": "echo \"(contracts: no tests)\""
+  },
+  "dependencies": {
+    "@asteasolutions/zod-to-openapi": "^7.3.4",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "openapi3-ts": "^4.5.0",
+    "typescript": "^5.8.3",
+    "yaml": "^2.7.1"
+  }
+}

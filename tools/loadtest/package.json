@@ -1,0 +1,14 @@
+{
+  "name": "@tt-tmc/loadtest",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo \"(loadtest: no build artifact)\"",
+    "lint": "eslint . --max-warnings 0",
+    "test": "echo \"(k6 scripts in phase 9)\""
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
